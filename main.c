@@ -12,7 +12,7 @@
         if(imc <= 18.5){
             printf("Abaixo do peso. ");
         }if((imc >= 18.5) & (imc <= 24.9)){
-            printf("Peso ideal (eutrofia) ");
+            printf("Peso ideal ");
         }if((imc >= 25.0) & (imc <= 29.9)){
             printf("Sobre peso");
         }if((imc >= 30) & (imc <= 34.9)){
@@ -20,11 +20,8 @@
         }if((imc >= 35) & (imc <= 39.9)){
             printf("Obesidade grau II ");
         }if(imc >= 40){
-            printf("Obesidade grau III (Móbida) ");
+            printf("Obesidade grau III ");
         }
-
-
-
 
         printf("\n Seu imc: %.2f", imc );
 
