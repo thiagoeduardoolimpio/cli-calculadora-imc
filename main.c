@@ -3,9 +3,9 @@
     int main(){
 
         printf("Digite seu peso: (ex.: 59.5) ");
-        scanf("%f", &peso);
+        scanf(" %f", &peso);
         printf("Digite sua altura; (ex.: 1.70) ");
-        scanf("%f", &altura);
+        scanf(" %f", &altura);
 
         imc = peso/(altura*altura);
 
@@ -14,7 +14,7 @@
         }if((imc >= 18.5) & (imc <= 24.9)){
             printf("Peso ideal ");
         }if((imc >= 25.0) & (imc <= 29.9)){
-            printf("Sobre peso");
+            printf("Sobre peso ");
         }if((imc >= 30) & (imc <= 34.9)){
             printf("obesidade grau I ");
         }if((imc >= 35) & (imc <= 39.9)){
@@ -23,6 +23,6 @@
             printf("Obesidade grau III ");
         }
 
-        printf("\n Seu imc: %.2f", imc );
+        printf("\n Seu imc: %.2f ", imc );
 
     }
