@@ -10,19 +10,19 @@
         imc = peso/(altura*altura);
 
         if(imc <= 18.5){
-            printf("Abaixo do peso. ");
-        }if((imc >= 18.5) & (imc <= 24.9)){
-            printf("Peso ideal ");
-        }if((imc >= 25.0) & (imc <= 29.9)){
-            printf("Sobre peso ");
-        }if((imc >= 30) & (imc <= 34.9)){
-            printf("obesidade grau I ");
-        }if((imc >= 35) & (imc <= 39.9)){
-            printf("Obesidade grau II ");
+            printf("Seu IMC indica que voce esta abaixo do peso.");
+        }if((imc >= 18.5) && (imc <= 24.9)){
+            printf("Seu IMC esta dentro da faixa de peso saudavel.");
+        }if((imc >= 25.0) && (imc <= 29.9)){
+            printf("Seu IMC indica sobrepeso.");
+        }if((imc >= 30) && (imc <= 34.9)){
+            printf("Seu IMC indica obesidade grau I.");
+        }if((imc >= 35) && (imc <= 39.9)){
+            printf("Seu IMC indica obesidade grau II.");
         }if(imc >= 40){
-            printf("Obesidade grau III ");
+            printf("Seu IMC indica obesidade grau III, tambem chamada de obesidade morbida.");
         }
 
-        printf("\n Seu imc: %.2f ", imc );
+        printf("\nSeu IMC é: %.2f", imc );
 
     }
